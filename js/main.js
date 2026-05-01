@@ -106,7 +106,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // ── Phase 2 (t=1-2): Preview shifts left, project details appear ──
         tl.to(".project-preview-container", {
-            left: "5%", x: 0, xPercent: 0, width: "62%",
+            left: "5%", x: 0, xPercent: 0, width: "58%",
             duration: 1, ease: "power2.inOut"
         }, 1);
         tl.to(".project-details", {
